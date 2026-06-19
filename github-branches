@@ -1,0 +1,8 @@
+$ git branch -a -vv
+  bug-fix-revert                ca7e457 [origin/bug-fix-revert] Add PR verification output
+  bug-fix-typo                  df3d59e [origin/bug-fix-typo] Fix typo in README
+* main                          ca7e457 [origin/main] Add PR verification output
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert ca7e457 Add PR verification output
+  remotes/origin/bug-fix-typo   df3d59e Fix typo in README
+  remotes/origin/main           ca7e457 Add PR verification output
